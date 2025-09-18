@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="styles.css" />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Secret of Stories Survey Form</title>
+</head>
+<body>
+<h1 id="title">The Secret of Stories Survey Form:</h1>
+  <p id="description">Please fill out this form and provide as much information as you can.</p>
+  <form id="survey-form">
+  <fieldset>
+    <label id="name-label">First name: <input name="first" required id="name" type="text" placeholder="John" /></label>
+  </fieldset>
+  <fieldset><label id="last-name">Last name: <input name="last" required id="last-name" type="text" placeholder="Doe" /></label></fieldset>
+  <fieldset><label id="email-label">Email address: <input required name="email" id="email" type="email" placeholder="johndoe@ilovebooks.com" /></label></fieldset>
+  <fieldset><label id="number-label">Age: <input name="number" required id="number" type="number" min="5" max="120" placeholder="17" /></label></fieldset>
+  <fieldset>
+    <legend>Gender (optional)</legend>
+    <label for="gender"> <input name="what" id="gender" Type="radio" checked value="male" /> Male</label><label for="gender"> <input id="gender" name="what" type="radio" value="female" /> Female</label></fieldset>
+  <fieldset><label for="referrer">How did you find The Secret of Stories? <input name="where" id="referrer" type="select" required /></label>
+  <dropdown>
+  <select id="dropdown" required>
+   <option>(choose from list)</option>
+   <option>Amazon Kindle</option>
+   <option>Barnes&Noble</option>
+   <option>Facebook</option>
+   <option>TikTok</option> 
+  </select>
+  </dropdown>
+  </fieldset>
+  <fieldset>
+    <legend>Who are your favourite characters?</legend><div class="container"><div class="column1"><label for="faves">Umwali <input id="faves" name="characters" type="checkbox" value="1" checked /></label>
+    <label for="faves">Rarito <input id="faves" name="characters" value="2" type="checkbox" /></label>
+    <label for="faves">William <input id="faves" name="characters" type="checkbox" value="3" /></label>
+    <label for="faves">Sedev <input id="faves" name="characters" value="4" type="checkbox" /></label>
+    <label for="faves">Manatu <input id="faves" name="characters" type="checkbox" value="5" /></label></div>
+    <div class="column2"><label for="faves">Nizam <input id="faves" name="characters" type="checkbox" value="6" /></label>
+    <label for="faves">Kaila <input id="faves" name="characters" type="checkbox" value="7" /></label>
+    <label for="faves">Marora <input id="faves" name="characters" type="checkbox" value="8" /></label>
+    <label for="faves">Sergio <input id="faves" name="characters" value="9" type="checkbox" /></label></div></div>
+    <legend for="reason" class="reason"><label for="why" class="why">Why do you like these characters?</label></legend><textarea rows="3" cols="35" id="why" class="why" name="characters" type="textarea" type="text" placeholder="I like the Umwali because he's wise and powerful."></textarea></fieldset>
+    <fieldset>
+      <label for="who">Who do you think is the Chaor? <textarea rows="3" cols="35" id="who" name="Chaor" type="textarea" type="text" placeholder="I think that William's father is the Chaor because..."></textarea></label></fieldset>
+      <button class="button" id="submit" value="submit">Submit</button>
+      <footer>Thank you for taking part in this survey. 
+        <p>For more information about the author and upcoming stories, please visit the <a href="https://www.amazon.co.uk/stores/author/B0CRQWSHPY?ingress=0&visitId=a57cab2f-fc1d-40a6-b7a3-19667ee0a759">author page<a> on Amazon.</p></footer>
+  </form>
+</body>
+</html>
